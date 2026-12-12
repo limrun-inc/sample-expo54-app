@@ -40,3 +40,8 @@ Examples also assert the visible text `Limrun Expo Test App`,
 `Hello, Limrun!`, and `Success: Limrun completed the automated test flow.`
 
 The app intentionally avoids custom native modules so it can run inside Expo Go.
+
+## Docs
+
+See [Run Detox tests](https://docs.limrun.com/testing/detox) and
+[Run Maestro flows](https://docs.limrun.com/testing/maestro) in the Limrun docs.
